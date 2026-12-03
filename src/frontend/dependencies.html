@@ -4,9 +4,6 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Dependencies — Universe Data Booklet</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     /* Mirrors src/frontend/style.css (terracotta theme) — self-contained subpage */
     :root {
@@ -38,9 +35,9 @@
       --color-success-400: #c75b3c;
       --color-danger-400: #d99a7a;
 
-      --font-display: 'Space Grotesk', system-ui, sans-serif;
-      --font-mono: 'JetBrains Mono', monospace;
-      --font-ui: 'Space Grotesk', system-ui, sans-serif;
+      --font-display: system-ui, -apple-system, 'Segoe UI', sans-serif;
+      --font-mono: ui-monospace, 'SFMono-Regular', Consolas, monospace;
+      --font-ui: system-ui, -apple-system, 'Segoe UI', sans-serif;
 
       --shadow-md: 0 8px 24px rgba(45, 24, 16, 0.25);
       --shadow-lg: 0 16px 48px rgba(45, 24, 16, 0.3);
@@ -282,7 +279,6 @@
         <thead><tr><th>Source</th><th>Endpoint</th><th>License / Attribution</th></tr></thead>
         <tbody>
           <tr><td><strong>NASA NEO Web API</strong></td><td><code>https://api.nasa.gov/neo/rest/v1/feed</code></td><td>NASA open data (public domain); uses NASA <code>DEMO_KEY</code> by default</td></tr>
-          <tr><td><strong>NASA JPL Small-Body Database</strong></td><td>Exoplanet/asteroid catalog CSV</td><td>NASA/JPL-Caltech public data</td></tr>
           <tr><td><strong>NASA Exoplanet Archive</strong></td><td><code>https://exoplanetarchive.ipac.caltech.edu</code> (pscompPSC table)</td><td>NASA/IPAC public data</td></tr>
         </tbody>
       </table>

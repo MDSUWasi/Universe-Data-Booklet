@@ -173,15 +173,15 @@ function renderCalcChart(results) {
       },
       scales: {
         x: {
-          title: { display: true, text: 'Similarity to Target (%)', color: 'var(--color-space-400)', font: { family: 'Space Grotesk', size: 11 } },
+          title: { display: true, text: 'Similarity to Target (%)', color: 'var(--color-space-400)', font: { family: 'system-ui, sans-serif', size: 11 } },
           grid: { color: 'rgba(255,255,255,0.04)' },
-          ticks: { color: 'var(--color-space-500)', font: { family: 'JetBrains Mono', size: 10 } },
+          ticks: { color: 'var(--color-space-500)', font: { family: 'ui-monospace, monospace', size: 10 } },
           min: 0,
           max: 100,
         },
         y: {
           grid: { display: false },
-          ticks: { color: 'var(--color-space-300)', font: { family: 'Space Grotesk', size: 10 } },
+          ticks: { color: 'var(--color-space-300)', font: { family: 'system-ui, sans-serif', size: 10 } },
         },
       },
     },

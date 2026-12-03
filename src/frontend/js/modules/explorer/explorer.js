@@ -281,7 +281,7 @@ function createSectors() {
     labelDiv.style.cssText = `
       position: absolute;
       color: ${'#' + color.toString(16).padStart(6, '0')};
-      font-family: 'Space Grotesk', sans-serif;
+      font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
       font-size: 12px;
       font-weight: 600;
       pointer-events: none;
@@ -382,7 +382,7 @@ function createObjects() {
       labelDiv.style.cssText = `
         position: absolute;
         color: ${'#' + props.color.toString(16).padStart(6, '0')};
-        font-family: 'Space Grotesk', sans-serif;
+        font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
         font-size: 11px;
         font-weight: 500;
         pointer-events: none;
@@ -546,7 +546,7 @@ function setupSectorButtons() {
       border: 1px solid rgba(255,255,255,0.1);
       border-radius: var(--radius-full);
       color: var(--color-space-400);
-      font-family: 'Space Grotesk', sans-serif;
+      font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
       font-size: 0.6875rem;
       font-weight: 600;
       cursor: pointer;
@@ -613,7 +613,7 @@ function setupUpgradeButtons() {
           <button class="upgrade-btn" data-upgrade="${key}" ${isMaxed || !canAfford ? 'disabled' : ''} style="
             padding: 0.375rem 0.875rem;
             border-radius: var(--radius-sm);
-            font-family: 'Space Grotesk', sans-serif;
+            font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
             font-size: 0.75rem;
             font-weight: 600;
             ${isMaxed ? 'background: rgba(34,197,94,0.2); color: var(--color-success-400); border: 1px solid rgba(34,197,94,0.3);' : canAfford ? `background: ${config.color}; color: #2d1810; border: none;` : 'background: rgba(255,255,255,0.05); color: var(--color-space-500); border: 1px solid rgba(255,255,255,0.1);'}

@@ -17,7 +17,7 @@ The application code is MIT licensed. Third-party data, images, and libraries re
 | Earth basemaps | Esri World Imagery, USGS The National Map, OpenStreetMap, CARTO |
 | Encyclopedia images | Wikimedia Commons (NASA/ESA/JPL/MPS/DLR/PSI, Rosetta/OSIRIS, Hubble, Voyager, Cassini, MESSENGER, MGS, LRO, Dawn, Juno) |
 | Bundled frontend libraries | Three.js, Chart.js, jsPDF, jsPDF-AutoTable, Leaflet, GSAP |
-| Fonts | Google Fonts: Space Grotesk, JetBrains Mono |
+| Fonts | System UI and monospace font stacks |
 | Offline tooling | Python, NumPy, SciPy, GDAL, SQLite |
 
 ---
@@ -30,7 +30,6 @@ The application code is MIT licensed. Third-party data, images, and libraries re
 |---|---|---|---|
 | **NASA Near-Earth Object (NEO) Web API** | Near-Earth Asteroid close-approach data | `https://api.nasa.gov/neo/rest/v1/feed` — used by `src/backend/client.py` and `scripts/fetch_data.py` | NASA open data (public domain). Uses `DEMO_KEY` by default. |
 | **NASA Exoplanet Archive / IPAC** | Confirmed exoplanet catalog (`pscompPSC` table) | `https://exoplanetarchive.ipac.caltech.edu/` — `scripts/fetch_data.py`; local CSV `src/data/exoplanets.csv` | NASA/IPAC public data. |
-| **NASA/JPL Small-Body Database** | Asteroid / small-body reference data credited in the project documentation | Referenced in `README.md`, `DEPENDENCIES.md`, and `THANK_YOU.md` as part of the NASA/JPL data family | NASA/JPL-Caltech public data. |
 
 > **Note on the map-view exoplanet simulation:** Hostnames and confirmed-planet attributes (radius, mass, ESI, orbital period, discovery method) come from the NASA Exoplanet Archive catalog above. The bundled catalog does not include parallax distances, so host-star sky positions in the 3D map view are illustrative/original (placed across a simulated Milky Way), not real astrometric coordinates. Each exoplanet orbits its own host star rather than a single central Sun.
 
@@ -146,12 +145,7 @@ All frontend libraries are bundled offline under `src/frontend/lib/` (Universe D
 
 ## 4. Fonts
 
-| Font | Source | License |
-|---|---|---|
-| **Space Grotesk** | Google Fonts — https://fonts.google.com/specimen/Space+Grotesk | SIL Open Font License 1.1 |
-| **JetBrains Mono** | Google Fonts — https://fonts.google.com/specimen/JetBrains+Mono | SIL Open Font License 1.1 |
-
-Loaded from `https://fonts.googleapis.com` in `src/frontend/index.html` and `src/frontend/style.css`.
+The frontend uses only operating-system UI and monospace font stacks. No web fonts are downloaded.
 
 ---
 

@@ -37,7 +37,6 @@ paid accounts are required.
 | Source | Endpoint | License / Attribution |
 |---|---|---|
 | **NASA NEO Web API** | `https://api.nasa.gov/neo/rest/v1/feed` | NASA open data (public domain); uses NASA `DEMO_KEY` by default |
-| **NASA JPL Small-Body Database** | Exoplanet/asteroid catalog CSV | NASA/JPL-Caltech public data |
 | **NASA Exoplanet Archive** | `https://exoplanetarchive.ipac.caltech.edu` (pscompPSC table) | NASA/IPAC public data |
 
 ### Planetary Explorer (Project Base)

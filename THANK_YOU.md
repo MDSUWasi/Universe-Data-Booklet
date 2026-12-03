@@ -16,7 +16,6 @@ public work.
 - **NASA Solar System Treks** — LRO WAC Mosaic (Moon) & Viking MDIM21 (Mars)
   tile rasters, served through the NASA/JPL Trek WMTS
 - **NASA Exoplanet Archive** (via IPAC) — confirmed exoplanet catalog
-- **NASA/JPL Small-Body Database**
 
 > NASA data is public domain.  Attribution: "NASA/JPL-Caltech" where applicable.
 

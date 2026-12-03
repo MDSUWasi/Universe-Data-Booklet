@@ -6,9 +6,18 @@ from pathlib import Path
 # Add parent to path
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-DATA_DIR = Path(__file__).parent.parent / "data"
+DATA_DIR = Path(__file__).parent.parent / "src" / "data"
 CACHE_DAYS = 7
-NASA_API_KEY = "DEMO_KEY"
+
+env_path = Path(__file__).parent.parent / ".env"
+if env_path.exists():
+    for raw_line in env_path.read_text(encoding="utf-8").splitlines():
+        line = raw_line.strip()
+        if line and not line.startswith("#") and "=" in line:
+            key, value = line.split("=", 1)
+            os.environ.setdefault(key.strip(), value.strip().strip('"').strip("'"))
+
+NASA_API_KEY = os.getenv("NASA_API_KEY", "DEMO_KEY")
 
 def ensure_dir(): DATA_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -26,9 +35,9 @@ def calc_esi(p):
     except: return 0.0
 
 def fetch_asteroids():
-    print("🌍 Fetching Asteroids (Last 90 Days)...")
+    print("🌍 Fetching Asteroids (Last 7 Days)...")
     end = datetime.now().strftime("%Y-%m-%d")
-    start = (datetime.now() - timedelta(days=90)).strftime("%Y-%m-%d")
+    start = (datetime.now() - timedelta(days=CACHE_DAYS)).strftime("%Y-%m-%d")
     url = f"https://api.nasa.gov/neo/rest/v1/feed?start_date={start}&end_date={end}&api_key={NASA_API_KEY}"
     
     try:

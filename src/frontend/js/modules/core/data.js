@@ -425,7 +425,7 @@ function updatePageHeader(view) {
   
   if (view === 'asteroids') {
     title.textContent = 'Near-Earth Asteroids';
-    subtitle.textContent = 'Tracking close approaches from the last 30 days';
+    subtitle.textContent = 'Tracking close approaches from the last 7 days';
   } else {
     title.textContent = 'Exoplanets';
     subtitle.textContent = 'Confirmed discoveries from NASA Exoplanet Archive';

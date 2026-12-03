@@ -52,7 +52,7 @@ function makeLabelSprite(text, color = '#ffffff') {
     const c = document.createElement('canvas');
     c.width = 512; c.height = 96;
     const ctx = c.getContext('2d');
-    ctx.font = 'bold 44px "Space Grotesk", system-ui, sans-serif';
+    ctx.font = 'bold 44px system-ui, -apple-system, "Segoe UI", sans-serif';
     ctx.textAlign = 'center';
     ctx.textBaseline = 'middle';
     ctx.lineWidth = 8;

@@ -601,7 +601,7 @@
                 ctx.lineWidth = 2;
                 ctx.strokeRect(0, 0, 256, 64);
                 ctx.fillStyle = '#ffffff';
-                ctx.font = 'bold 20px "Space Grotesk", sans-serif';
+                ctx.font = 'bold 20px system-ui, -apple-system, "Segoe UI", sans-serif';
                 ctx.textAlign = 'center';
                 ctx.fillText(site.name.length > 20 ? site.name.slice(0, 18) + '…' : site.name, 128, 38);
                 const tex = new THREE.CanvasTexture(canvas);

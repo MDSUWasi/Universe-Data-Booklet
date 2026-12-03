@@ -9,9 +9,8 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 SRC_DIR = os.path.join(BASE_DIR, '..')
 CACHE_DIR = os.path.join(SRC_DIR, 'data')   # -> <root>/src/data
 
-# Align with server.py REFRESH_THRESHOLD_DAYS = 7 and MAX_CACHE_AGE_DAYS = 90
-CACHE_DURATION_SECONDS = 7 * 24 * 60 * 60      # 7 Days (matches server refresh threshold)
-CLEANUP_THRESHOLD = 90 * 24 * 60 * 60          # 90 Days (matches server.py retention)
+CACHE_DURATION_SECONDS = int(os.getenv("REFRESH_THRESHOLD_DAYS", "7")) * 24 * 60 * 60
+CLEANUP_THRESHOLD = int(os.getenv("MAX_CACHE_AGE_DAYS", "90")) * 24 * 60 * 60
 
 # Thread lock for coordinating with server.py cache refresh operations
 _cache_lock = threading.Lock()

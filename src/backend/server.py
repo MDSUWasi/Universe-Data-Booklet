@@ -18,6 +18,25 @@ from contextlib import closing
 
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
+def load_env_file(path=None):
+    """Load a root .env file without overriding process environment variables."""
+    if path is None:
+        path = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), '.env')
+    try:
+        with open(path, 'r', encoding='utf-8') as env_file:
+            for raw_line in env_file:
+                line = raw_line.strip()
+                if not line or line.startswith('#') or '=' not in line:
+                    continue
+                key, value = line.split('=', 1)
+                key = key.strip()
+                value = value.strip().strip('"').strip("'")
+                os.environ.setdefault(key, value)
+    except FileNotFoundError:
+        pass
+
+load_env_file()
+
 from client import fetch_asteroids, fetch_exoplanets
 from cache_manager import cleanup_old_cache
 from local_chat import answer_question
@@ -35,8 +54,8 @@ DATA_DIR = os.path.join(SRC_DIR, 'data')
 # Cache refresh policy: asteroids are re-fetched from NASA every 7 days and
 # cached data older than 90 days is deleted.  (client.py's CACHE_DAYS mirrors
 # this 7-day threshold.)
-REFRESH_THRESHOLD_DAYS = 7
-MAX_CACHE_AGE_DAYS = 90
+REFRESH_THRESHOLD_DAYS = int(os.getenv("REFRESH_THRESHOLD_DAYS", "7"))
+MAX_CACHE_AGE_DAYS = int(os.getenv("MAX_CACHE_AGE_DAYS", "90"))
 CACHE_FILE = os.path.join(DATA_DIR, 'cached_asteroids.json')
 
 RATE_LIMIT_WINDOW_SECONDS = int(os.getenv("RATE_LIMIT_WINDOW_SECONDS", "60"))
@@ -168,8 +187,8 @@ class SecureHandler(http.server.SimpleHTTPRequestHandler):
         self.send_header('Content-Security-Policy',
                          "default-src 'self'; "
                          "script-src 'self' 'unsafe-inline'; "
-                         "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; "
-                         "font-src 'self' https://fonts.gstatic.com; "
+                         "style-src 'self' 'unsafe-inline'; "
+                         "font-src 'self'; "
                          "img-src 'self' data: https:; "
                          "connect-src 'self'; "
                          "frame-ancestors 'none'; "
