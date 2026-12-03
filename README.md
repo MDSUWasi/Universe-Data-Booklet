@@ -21,12 +21,14 @@ Universe Data Booklet is an interactive astronomy and planetary-science website 
 <h2 align="center">✨ Key Features</h2>
 
 - **🪐 Planetary Explorer:** A browser-first research app for exploring, comparing, and planning across planetary terrain sites on Earth, the Moon, and Mars. Embedded as a **native in-page tab** (select the **🪐 Planetary Explorer** tab, or open `/pb/` standalone).
-### Sub-Features 
-Sub-Features
-    - **encyclopedia** of the full Solar System. The **Sun** (with a direct-viewing eye-safety warning), Mercury, Venus, Earth, the Moon, Mars, Jupiter, Saturn, Uranus, Neptune, Pluto, Ceres, and 9 moons (Phobos, Deimos, Io, Europa, Ganymede, Callisto, Titan, Enceladus, Triton). Each with a bundled reference photo, a Leaflet map atlas with NASA Trek WMTS basemaps, 
-    - **3D Terrain Lab**: View the similar places of landing sites of Moon and Mars on  Earth in 3D.
-    - **Discovery Lab** that screens any Earth coordinate for slope/relief, 
-    - **Mission Planner wizard**, terrain comparison, patch explorer, scale sensitivity, and a realtime dashboard  [all backed by a SQLite upstream-cache proxy.]
+### Sub-Features  Under Planetary Explorer
+---
+- **encyclopedia** of the full Solar System. The **Sun** (with a direct-viewing eye-safety warning), Mercury, Venus, Earth, the Moon, Mars, Jupiter, Saturn, Uranus, Neptune, Pluto, Ceres, and 9 moons (Phobos, Deimos, Io, Europa, Ganymede, Callisto, Titan, Enceladus, Triton). Each with a bundled reference photo, a Leaflet map atlas with NASA Trek WMTS basemaps, 
+
+- **3D Terrain Lab**: View the similar places of landing sites of Moon and Mars on  Earth in 3D.
+- **Discovery Lab** that screens any Earth coordinate for slope/relief, 
+- **Mission Planner wizard**, terrain comparison, patch explorer, scale sensitivity, and a realtime dashboard  [all backed by a SQLite upstream-cache proxy.]
+---
 
 - **Near-Earth Asteroids (NEO):** Tracking of objects within Earth's orbit. (It fetches new data every **7 days** and keeps cached data for 90 days.)
 - **Confirmed Exoplanets:** A catalog of thousands (around 6,000 exoplanets) of discovered worlds with calculated Earth Similarity Index (ESI). (Currently, this data is not updated in realtime. It uses CSV instead )
@@ -72,7 +74,7 @@ One of the biggest challenges in public API projects is hitting rate limits when
 - **All JS/CSS dependencies are bundled offline** under `src/frontend/lib/` and `Project Base/frontend/lib/` -- no CDN required after first load.
 - **Data:** NASA NEO Web API & NASA Exoplanet Archive (CSV); Planetary terrain from LRO, Copernicus DEM, MRO CTX (via the Planetary Explorer feature)
 - **Deployment:** Run anywhere with Python 3.9+ (Linux, macOS, Windows/WSL)
-- **Screen:** Use screen wider than 10 inch. If using mobile phone, then set the browser to desktop site. Currently this site have no capabilities to be run on Phone (I mean the deployed site, not the source code). The mobile version may be available in the future updates (But I can't tell on which version)
+- **Screen:** The website runs on any screen but using a screen wider than 10 Inch will give the best UI view and using the mobile site as desktop mode is appriciated. 
 
 ---
 
@@ -80,7 +82,7 @@ One of the biggest challenges in public API projects is hitting rate limits when
 
 ### Prerequisites
 
-Python (Latest) installed
+Python (Latest) installed <br>
 Internet connection (for initial data fetch)
 
 ### Installation
