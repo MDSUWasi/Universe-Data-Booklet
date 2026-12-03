@@ -1,29 +1,35 @@
-<h5 align="right"><i>Last README Update: 17 November 2026</i></h4>
-<h1 align="center"> 🌌 Universe Data Booklet</h1>
+<h5 align="right"><i>Last README Update: 03 2026</i></h4>
+<h1 align="center">Universe Data Booklet (UDB)</h1>
 
-> **An interactive data explorer for Near-Earth Asteroids, Exoplanets, Planets (of Solar System) and planetary terrain.**  
+> **An interactive data explorer on Near-Earth Asteroids, Exoplanets, Planets, Sun, Some Selected Moons and planetary terrain (Limited to Earth, Moon and Mars).**  
 > *Built for students, educators and for study purpose* 
 
+---
 <h3>
 <p style="color:red"><b><u>I cannot gurrantee that all the data and calculations are accurate and correct. So, Please recheck before any serious use</b></u></p>
 </h3>
 
-![License](https://img.shields.io/badge/License-MIT-green)
+---
 
-![Hackatime](https://hackatime.hackclub.com/api/v1/badge/U0B5XFH01GQ/MDSUWasi/Universe-Data-Booklet)
+![License](https://img.shields.io/badge/License-MIT-green) ![Hackatime](https://hackatime.hackclub.com/api/v1/badge/U0B5XFH01GQ/MDSUWasi/Universe-Data-Booklet)
 
 
-Universe Data Booklet is an interactive astronomy and planetary-science website (its name says "booklet" but it is a web app) that transforms raw space data into an intuitive, graphical experience. It is **not limited to exoplanets and asteroids**, it also embeds the **Planetary Explorer** research tool for terrain across Earth, the Moon, and Mars. Whether you are tracking potentially hazardous asteroids, analyzing the habitability of distant exoplanets, or screening candidate landing sites for slope and roughness, this tool provides insights with **zero latency** thanks to its intelligent local caching architecture. And everything is not limited to those!
+Universe Data Booklet is an interactive astronomy and planetary-science website (it's name says "booklet" but it is a web app) that transforms raw space data into an intuitive, graphical experience. It is contains data on **Exoplanets** (around approximately 6000 exoplanets from raw csv), **Near-Earth Asteroids** (Only those which are near to Earth in last month), **Planets** (currently limited to solar system) **Star** (Currently limited to <b><u>Sun</u></b> but updats upcoming). There are features for planetary terrian for working with the landing sites on **Moon** and **Mars** with the mathematical similar places on **Earth**.
 
 ---
 
 <h2 align="center">✨ Key Features</h2>
 
-### 📊 **Multi-Dataset Analysis**
-Universe Data Booklet covers three domains, not just two:
-- **🪐 Planetary Explorer (Project Base):** A browser-first research app for exploring, comparing, and planning across planetary terrain sites on Earth, the Moon, and Mars. Embedded as a **native in-page tab** (select the **🪐 Planetary Explorer** tab, or open `/pb/` standalone). Features an encyclopedia of the **full Solar System** — the **Sun** (with a direct-viewing eye-safety warning), Mercury, Venus, Earth, the Moon, Mars, Jupiter, Saturn, Uranus, Neptune, **Pluto**, **Ceres**, and 9 moons (Phobos, Deimos, Io, Europa, Ganymede, Callisto, Titan, Enceladus, Triton) — each with a bundled reference photo, a Leaflet map atlas with NASA Trek WMTS basemaps, a 3D Terrain Lab (Three.js), a Discovery Lab that screens any Earth coordinate for slope/relief, a Mission Planner wizard, terrain comparison, patch explorer, scale sensitivity, and a realtime dashboard -- all backed by a SQLite upstream-cache proxy (Open-Meteo, NASA, USGS, Open Notify).
+- **🪐 Planetary Explorer:** A browser-first research app for exploring, comparing, and planning across planetary terrain sites on Earth, the Moon, and Mars. Embedded as a **native in-page tab** (select the **🪐 Planetary Explorer** tab, or open `/pb/` standalone).
+### Sub-Features 
+Sub-Features
+    - **encyclopedia** of the full Solar System. The **Sun** (with a direct-viewing eye-safety warning), Mercury, Venus, Earth, the Moon, Mars, Jupiter, Saturn, Uranus, Neptune, Pluto, Ceres, and 9 moons (Phobos, Deimos, Io, Europa, Ganymede, Callisto, Titan, Enceladus, Triton). Each with a bundled reference photo, a Leaflet map atlas with NASA Trek WMTS basemaps, 
+    - **3D Terrain Lab**: View the similar places of landing sites of Moon and Mars on  Earth in 3D.
+    - **Discovery Lab** that screens any Earth coordinate for slope/relief, 
+    - **Mission Planner wizard**, terrain comparison, patch explorer, scale sensitivity, and a realtime dashboard  [all backed by a SQLite upstream-cache proxy.]
+
 - **Near-Earth Asteroids (NEO):** Tracking of objects within Earth's orbit. (It fetches new data every **7 days** and keeps cached data for 90 days.)
-- **Confirmed Exoplanets:** A catalog of thousands (around 6,000 exoplanets) of discovered worlds with calculated Earth Similarity Index (ESI). (Currently, this data is not updated in realtime; the site uses a CSV dataset for this.)
+- **Confirmed Exoplanets:** A catalog of thousands (around 6,000 exoplanets) of discovered worlds with calculated Earth Similarity Index (ESI). (Currently, this data is not updated in realtime. It uses CSV instead )
 
 ### 🎨 **Immersive Visualization & Features**
 - **Dynamic Charts:** Real-time bar charts pop up powered by Chart.js to visualize size and velocity distributions.
@@ -111,7 +117,7 @@ Open a Pull Request
 
 
 ### 📜 Legal & Privacy
-- **[Terms & Conditions](/terms)** — educational-use disclaimer, acceptable use, third-party data licences, limitation of liability.
+- **[Terms & Conditions](/terms)** — educational use disclaimer, acceptable use, third-party data licences, limitation of liability.
 - **[Privacy Policy](/privacy)** — no accounts, no cookies, no analytics, no trackers; only `localStorage` preferences on your device.
 - **[Dependencies](/dependencies)** — every bundled library, data source, and encyclopedia image with licence and author.
 - **[Credits](CREDITS.md)** — a consolidated credit for every data source, API, bundled dependency, font, and local image asset (including the Project Base/Planetary Explorer feature).
@@ -124,10 +130,6 @@ Distributed under the MIT License (Because I want to give the others the many po
 - Full citations for every data source and library: see **[THANK_YOU.md](THANK_YOU.md)**.
 - Complete credits for every data source, API, bundled dependency, font, and local image: see **[CREDITS.md](CREDITS.md)**.
 - Bundled dependencies, licenses, and data-source attributions: see **[DEPENDENCIES.md](DEPENDENCIES.md)** (renamed from `THIRD_PARTY_LICENSES.md`). See LICENSE for more information.
-
-- NASA: For providing free, open-access space data APIs.
-- Three.js, Chart.js, jsPDF: For powerful, open-source visualization libraries.
-
 
 
 ---
